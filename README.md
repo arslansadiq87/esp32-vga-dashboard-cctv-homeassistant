@@ -36,6 +36,9 @@ A retro-style, 640 × 480 Home Assistant dashboard for an ESP32-S3 board with 16
 </p>
 
 
+<a href="https://techpandalabs.com/projects/esp32-s3-vga-home-assistant-cctv-dashboard/">Read the full article on TechPanda Labs</a>
+
+
 > **Camera behavior:** this firmware requests a JPEG snapshot over HTTP. It does not open or decode an RTSP video stream. The RTSP port and substream settings some DVRs expose are not used by this project.
 
 ## What it does
